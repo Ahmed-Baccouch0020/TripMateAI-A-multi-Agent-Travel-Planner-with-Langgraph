@@ -55,7 +55,7 @@ def flight_agent(state:TravelState):
            "messages":[AIMessage(content="Flight results fetches")],
            "llm_calls":state["llm_calls"]+1}    
 def hotel_agent(state:TravelState):
-    query=f"Best hotels for {state["user_query"]}"
+    query=f"Best hotels for {state['user_query']}"
     hotels_results=tavily_serach(query)
     return{"hotel_results":hotels_results,
            "messages":[AIMessage(content="Hotel information fetched")],
